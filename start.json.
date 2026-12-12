@@ -1,0 +1,6 @@
+start.json
+{
+  "name": "My TV Menu",
+  "version": "1.0.0",
+  "parameter": "content:https://lovserega.github.io/msx-tv-menu/content.json"
+}
