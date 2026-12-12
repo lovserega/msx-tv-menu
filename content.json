@@ -1,0 +1,36 @@
+
+{
+  "name": "My TV Menu",
+  "version": "1.0.0",
+  "type": "pages",
+  "compress": true,
+  "headline": "МОИ ПРИЛОЖЕНИЯ",
+  "pages": [
+    {
+      "items": [
+        {
+          "type": "default",
+          "layout": "2,1,5,6",
+          "round": true,
+          "color": "msx-glass",
+          "image": "http://192.168.0.182:8081/msx/antenna-icon.png",
+          "imageFiller": "cover",
+          "title": "ANTENNA TV",
+          "alignment": "center",
+          "action": "link:https://tv.antenna-tv.com"
+        },
+        {
+          "type": "default",
+          "layout": "9,1,5,6",
+          "round": true,
+          "color": "msx-glass",
+          "image": "http://192.168.0.182:8081/msx/lampa-icon.png",
+          "imageFiller": "cover",
+          "title": "LAMPA",
+          "alignment": "center",
+          "action": "link:http://lampa.mx"
+        }
+      ]
+    }
+  ]
+}
