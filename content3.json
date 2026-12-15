@@ -10,7 +10,7 @@
       "items": [
         {
           "type": "default",
-          "layout": "2,1,3,6",
+          "layout": "1,2,4,6",
           "round": true,
           "color": "msx-glass",
           "image": "https://lovserega.github.io/msx-tv-menu/antenna-icon.png",
@@ -20,7 +20,7 @@
         },
         {
           "type": "default",
-          "layout": "5,1,3,6",
+          "layout": "5,2,4,6",
           "round": true,
           "color": "msx-glass",
           "image": "https://lovserega.github.io/msx-tv-menu/lampa-icon.png",
@@ -30,7 +30,7 @@
         },
         {
           "type": "default",
-          "layout": "8,1,3,6",
+          "layout": "9,2,4,6",
           "round": true,
           "color": "msx-glass",
           "image": "https://lovserega.github.io/msx-tv-menu/kinopoisk-icon.png",
