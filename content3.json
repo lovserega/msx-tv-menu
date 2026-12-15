@@ -47,7 +47,7 @@
           "image": "https://lovserega.github.io/msx-tv-menu/kinopoisk-icon.png",
           "imageFiller": "fit",
           "alignment": "center",
-          "action": "link:window:https://smarttv-app.ott.yandex.ru/"
+         "action": "link:https://smarttv-app.ott.yandex.ru/"
         }
       ]
     }
