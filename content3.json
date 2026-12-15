@@ -3,38 +3,49 @@
   "name": "My TV Menu",
   "version": "1.0.0",
   "type": "pages",
-  "compress": true,
-  "headline": "МОИ ПРИЛОЖЕНИЯ",
+  "compress": false,
+  "headline": "",
+  "transparent": true,
   "pages": [
     {
       "items": [
         {
+          "type": "space",
+          "layout": "0,0,12,1",
+          "text": "МОИ ПРИЛОЖЕНИЯ",
+          "alignment": "center",
+          "color": "msx-white"
+        },
+        {
           "type": "default",
-          "layout": "1,2,4,6",
+          "layout": "0,1,4,4",
+          "offset": "0.15,0,-0.3,0",
           "round": true,
           "color": "msx-glass",
           "image": "https://lovserega.github.io/msx-tv-menu/antenna-icon.png",
-          "imageFiller": "contain",
+          "imageFiller": "fit",
           "alignment": "center",
           "action": "link:https://tv.antenna-tv.com"
         },
         {
           "type": "default",
-          "layout": "5,2,4,6",
+          "layout": "4,1,4,4",
+          "offset": "0.15,0,-0.3,0",
           "round": true,
           "color": "msx-glass",
           "image": "https://lovserega.github.io/msx-tv-menu/lampa-icon.png",
-          "imageFiller": "contain",
+          "imageFiller": "fit",
           "alignment": "center",
           "action": "link:https://cf.lampa.mx"
         },
         {
           "type": "default",
-          "layout": "9,2,4,6",
+          "layout": "8,1,4,4",
+          "offset": "0.15,0,-0.3,0",
           "round": true,
           "color": "msx-glass",
           "image": "https://lovserega.github.io/msx-tv-menu/kinopoisk-icon.png",
-          "imageFiller": "contain",
+          "imageFiller": "fit",
           "alignment": "center",
           "action": "link:https://smarttv-app.ott.yandex.ru/"
         }
