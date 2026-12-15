@@ -10,12 +10,11 @@
       "items": [
         {
           "type": "default",
-          "layout": "1,1,3,6",
+          "layout": "2,1,3,6",
           "round": true,
           "color": "msx-glass",
           "image": "https://lovserega.github.io/msx-tv-menu/antenna-icon.png",
           "imageFiller": "contain",
-          "title": "ANTENNA TV",
           "alignment": "center",
           "action": "link:https://tv.antenna-tv.com"
         },
@@ -26,18 +25,16 @@
           "color": "msx-glass",
           "image": "https://lovserega.github.io/msx-tv-menu/lampa-icon.png",
           "imageFiller": "contain",
-          "title": "LAMPA",
           "alignment": "center",
           "action": "link:https://cf.lampa.mx"
         },
         {
           "type": "default",
-          "layout": "9,1,3,6",
+          "layout": "8,1,3,6",
           "round": true,
           "color": "msx-glass",
           "image": "https://lovserega.github.io/msx-tv-menu/kinopoisk-icon.png",
           "imageFiller": "contain",
-          "title": "КИНОПОИСК",
           "alignment": "center",
           "action": "link:https://smarttv-app.ott.yandex.ru/"
         }
