@@ -4,6 +4,7 @@
   "version": "1.0.0",
   "type": "pages",
   "compress": false,
+  "cache": false,
   "headline": "",
   "transparent": true,
   "pages": [
