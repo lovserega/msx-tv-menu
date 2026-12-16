@@ -25,18 +25,16 @@
           "image": "https://lovserega.github.io/msx-tv-menu/antenna-icon.png",
           "imageFiller": "fit",
           "alignment": "center",
-          
-"action": "start",
-"data": {
-  "name": "Antenna",
-  "version": "1.0.0",
-  "parameter": "menu:request:interaction:menu@https://tv.antenna-tv.com/msx/app.html",
-  "launcher": {
-    "image": "https://tv.antenna-tv.com/msx/launcher.png",
-    "color": "#070708"
-  }
-}
-
+          "action": "start",
+          "data": {
+            "name": "Antenna",
+            "version": "1.0.0",
+            "parameter": "menu:request:interaction:menu@https://tv.antenna-tv.com/msx/app.html",
+            "launcher": {
+              "image": "https://tv.antenna-tv.com/msx/launcher.png",
+              "color": "#070708"
+            }
+          }
         },
         {
           "type": "default",
@@ -58,7 +56,7 @@
           "image": "https://lovserega.github.io/msx-tv-menu/kinopoisk-icon.png",
           "imageFiller": "fit",
           "alignment": "center",
-         "action": "link:https://smarttv-app.ott.yandex.ru/"
+          "action": "link:https://smarttv-app.ott.yandex.ru/"
         }
       ]
     }
