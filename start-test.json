@@ -1,5 +1,5 @@
 {
   "name": "Antenna Test",
   "version": "1.0.0",
-  "action": "link:https://msx.benzac.de/?start=menu:request:interaction:menu@https://tv.antenna-tv.com/msx/app.html&leave=1"
+  "action": "link:replace:https://msx.benzac.de/?start=content:https://lovserega.github.io/msx-tv-menu/test-antenna.json&back=0&exit=11&leave=0"
 }
