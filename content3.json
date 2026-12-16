@@ -25,7 +25,18 @@
           "image": "https://lovserega.github.io/msx-tv-menu/antenna-icon.png",
           "imageFiller": "fit",
           "alignment": "center",
-          "action": "menu:request:interaction:menu@https://tv.antenna-tv.com/msx/app.html"
+          
+"action": "start",
+"data": {
+  "name": "Antenna",
+  "version": "1.0.0",
+  "parameter": "menu:request:interaction:menu@https://tv.antenna-tv.com/msx/app.html",
+  "launcher": {
+    "image": "https://tv.antenna-tv.com/msx/launcher.png",
+    "color": "#070708"
+  }
+}
+
         },
         {
           "type": "default",
