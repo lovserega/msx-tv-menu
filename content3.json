@@ -4,8 +4,9 @@
   "version": "1.0.0",
   "type": "pages",
   "compress": false,
-  "cache": false,
-  "headline": "",
+ "cache": false,
+"background": "https://lovserega.github.io/msx-tv-menu/background.png",
+"headline": "",
   "transparent": true,
   "pages": [
     {
