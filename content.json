@@ -18,7 +18,7 @@
           "imageFiller": "cover",
           "title": "ANTENNA TV",
           "alignment": "center",
-         https://tv.antenna-tv.com
+         "action": "link:https://tv.antenna-tv.com"
         },
         {
           "type": "default",
