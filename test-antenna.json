@@ -1,0 +1,56 @@
+
+{
+  "name": "Antenna Test",
+  "version": "1.0.0",
+  "type": "pages",
+  "compress": false,
+  "cache": false,
+  "headline": "",
+  "transparent": true,
+  "pages": [
+    {
+      "items": [
+        {
+          "type": "space",
+          "layout": "0,0,12,1",
+          "text": "ТЕСТ ANTENNA",
+          "alignment": "center",
+          "color": "msx-white"
+        },
+        {
+          "type": "default",
+          "layout": "0,1,4,4",
+          "offset": "0.15,0,-0.3,0",
+          "round": true,
+          "color": "msx-glass",
+          "image": "https://lovserega.github.io/msx-tv-menu/antenna-icon.png",
+          "imageFiller": "fit",
+          "alignment": "center",
+          "action": "link:https://tv.antenna-tv.com"
+        },
+        {
+          "type": "default",
+          "layout": "4,1,4,4",
+          "offset": "0.15,0,-0.3,0",
+          "round": true,
+          "color": "msx-glass",
+          "image": "https://lovserega.github.io/msx-tv-menu/lampa-icon.png",
+          "imageFiller": "fit",
+          "alignment": "center",
+          "action": "link:https://cf.lampa.mx"
+        },
+        {
+          "type": "default",
+          "layout": "8,1,4,4",
+          "offset": "0.15,0,-0.3,0",
+          "round": true,
+          "color": "msx-glass",
+          "image": "https://lovserega.github.io/msx-tv-menu/kinopoisk-icon.png",
+          "imageFiller": "fit",
+          "alignment": "center",
+          "action": "link:https://smarttv-app.ott.yandex.ru/"
+        }
+      ]
+    }
+  ]
+}
