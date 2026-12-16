@@ -11,13 +11,7 @@
   "pages": [
     {
       "items": [
-        {
-          "type": "space",
-          "layout": "0,0,12,1",
-          "text": "МОИ ПРИЛОЖЕНИЯ",
-          "alignment": "center",
-          "color": "msx-white"
-        },
+       
         {
           "type": "default",
           "layout": "0,1,4,4",
