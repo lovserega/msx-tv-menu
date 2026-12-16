@@ -25,7 +25,7 @@
           "image": "https://lovserega.github.io/msx-tv-menu/antenna-icon.png",
           "imageFiller": "fit",
           "alignment": "center",
-          "action": "https://tv.antenna-tv.com"
+          "action": "link:https://tv.antenna-tv.com"
         },
         {
           "type": "default",
