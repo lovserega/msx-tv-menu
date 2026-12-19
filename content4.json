@@ -50,7 +50,7 @@
           "offset": "0.15,0,-0.3,0",
           "round": true,
           "color": "msx-glass",
-          "image": "https://lovserega.github.io/msx-tv-menu/ott-icon.png",
+          "image": "https://dl.memuplay.com/new_market/img/es.ottplayer.tv.icon.2025-08-19-19-57-21.png",
           "imageFiller": "fit",
           "alignment": "center",
           "action": "link:https://ottp.eu.org/"
