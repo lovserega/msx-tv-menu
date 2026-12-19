@@ -1,9 +1,8 @@
-
 {
   "name": "My TV Menu",
   "version": "1.0.0",
   "type": "pages",
-  "compress": false,
+  "compress": true,
   "cache": false,
   "background": "https://lovserega.github.io/msx-tv-menu/background.png",
   "headline": "",
