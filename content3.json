@@ -1,6 +1,6 @@
 {
   "name": "My TV Menu",
-  "version": "1.1.2",
+  "version": "1.1.3",
   "type": "pages",
   "compress": false,
   "cache": false,
@@ -49,7 +49,7 @@
           "offset": "0,0,0,0",
           "round": true,
           "color": "msx-glass",
-          "image": "https://lovserega.github.io/msx-tv-menu/ott-player-icon-v2.jpg.png?v=2",
+          "image": "https://lovserega.github.io/msx-tv-menu/ott-player-icon-v2.jpg.png.png?v=1",
           "imageFiller": "fit",
           "alignment": "center",
           "action": "link:http://widget.ottplayer.tv"
