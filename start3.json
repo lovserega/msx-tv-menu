@@ -1,6 +1,5 @@
-
 {
   "name": "My TV Menu",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "parameter": "content:https://lovserega.github.io/msx-tv-menu/content3.json"
 }
