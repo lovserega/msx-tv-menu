@@ -49,7 +49,7 @@
           "offset": "0,0,0,0",
           "round": true,
           "color": "msx-glass",
-          "image": "https://lovserega.github.io/msx-tv-menu/ott-player-icon-v2.jpg.png",
+          "image": "https://lovserega.github.io/msx-tv-menu/ott-player-icon-v2.jpg.png?v=2",
           "imageFiller": "fit",
           "alignment": "center",
           "action": "link:http://widget.ottplayer.tv"
