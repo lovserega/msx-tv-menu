@@ -34,7 +34,7 @@
         },
         {
           "type": "default",
-          "layout": "1.5,3,4,3",
+          "layout": "1.5,2.8,4,3",
           "offset": "0,0,0,0",
           "round": true,
           "color": "msx-glass",
@@ -45,7 +45,7 @@
         },
         {
           "type": "default",
-          "layout": "6.5,3,4,3",
+          "layout": "6.5,2.8,4,3",
           "offset": "0,0,0,0",
           "round": true,
           "color": "msx-glass",
