@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#29252d"/><stop offset=".52" stop-color="#09090f"/><stop offset="1" stop-color="#171126"/></linearGradient>
+ <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffd52a"/><stop offset=".28" stop-color="#ff7a00"/><stop offset=".55" stop-color="#f20b58"/><stop offset=".78" stop-color="#a000ff"/><stop offset="1" stop-color="#ff39a6"/></linearGradient>
+ <linearGradient id="play" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#cfd2e3"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="10"/></filter>
+</defs>
+<rect x="10" y="10" width="492" height="492" rx="100" fill="url(#bg)"/>
+<path d="M92 242 C120 114 286 66 405 142 C471 184 469 283 398 348 C317 422 165 411 100 332" fill="none" stroke="url(#ring)" stroke-width="42" stroke-linecap="round"/>
+<path d="M92 242 C120 114 286 66 405 142 C471 184 469 283 398 348 C317 422 165 411 100 332" fill="none" stroke="url(#ring)" stroke-width="24" opacity=".8" filter="url(#glow)"/>
+<path d="M211 177 Q196 168 196 190 L196 322 Q196 344 217 332 L333 270 Q352 258 333 246 Z" fill="url(#play)"/>
+<text x="256" y="432" font-family="Arial,Helvetica,sans-serif" font-size="54" font-weight="700" text-anchor="middle" fill="#fff" letter-spacing="5">OTT PLAYER</text>
+</svg>
