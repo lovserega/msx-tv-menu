@@ -52,7 +52,7 @@
           "image": "https://lovserega.github.io/msx-tv-menu/ott-player-icon.svg",
           "imageFiller": "fit",
           "alignment": "center",
-          "action": "link:https://ottp.eu.org/"
+          "action": "link:http://widget.ottplayer.tv"
         }
       ]
     }
